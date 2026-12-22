@@ -2,7 +2,7 @@
 
 Predicting the number of likes on Indonesian tweets with a **soft-hurdle LightGBM model** and **fine-tuned IndoBERTweet** features.
 
-**ADIKARA 2026 Data Mining Competition — Finalist** · Leaderboard RMSLE **1.32590**
+**ADIKARA 2026 Data Mining Competition — Finalist** · Leaderboard Top 2 RMSLE **1.32590**
 
 [![Python](https://img.shields.io/badge/Python-3-blue)](#reproducing-the-results)
 [![LightGBM](https://img.shields.io/badge/LightGBM-4.6.0-green)](#5-soft-hurdle-model)
