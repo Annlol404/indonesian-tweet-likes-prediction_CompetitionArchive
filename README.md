@@ -9,7 +9,7 @@ Predicting the number of likes on Indonesian tweets with a **soft-hurdle LightGB
 [![IndoBERTweet](https://img.shields.io/badge/IndoBERTweet-fine--tuned-orange)](#4-indobertweet-as-a-feature-generator)
 [![Checkpoints](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-checkpoints-yellow)](https://huggingface.co/AshWasHereandThere/adikara-2026-likes-v3)
 
-Team **fortis fortuna adihidayat**: Annisa Wardah Sibarani, Callista Azizah Putri, Nadya Aliyya Azahra
+Team **fortis fortuna adihidayat**
 
 ---
 
